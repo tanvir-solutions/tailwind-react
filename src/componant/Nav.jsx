@@ -1,44 +1,54 @@
-import React from "react";
+import { Menu, X } from "lucide-react";
+import React, { useState } from "react";
 const navigationData = [
   {
     id: 1,
     name: "Home",
-    url: "/"
+    url: "/",
   },
   {
     id: 2,
     name: "About",
-    url: "/about"
+    url: "/about",
   },
   {
     id: 3,
     name: "Services",
-    url: "/services"
+    url: "/services",
   },
   {
     id: 4,
     name: "Blog",
-    url: "/blog"
+    url: "/blog",
   },
   {
     id: 5,
     name: "Contact",
-    url: "/contact"
-  }
+    url: "/contact",
+  },
 ];
 
 const Nav = () => {
+  const [open, setOpen] = useState(false);
+  const links = navigationData.map((rout) => (
+    <li key={rout.id} className="mr-10">
+      <a href="/">{rout.name}</a>
+    </li>
+  ));
   return (
-    <nav >
-       <ul className='flex flex-nowrap'> {
-            navigationData.map(rout=>  <li key={rout.id} className='mr-20'>
-                <a href="/">{rout.name}</a></li>)
-        }</ul>
-      {/* <ul className='flex'>
-        <li className='mr-10'><a href="/">home</a></li>
-        <li className='mr-10'><a href="about">about</a></li>
-        <li className='mr-10'><a href="/blog">blog</a></li>
-    </ul> */}
+    <nav className="flex justify-between mx-5 mt-2">
+      <span className="flex" onClick={() => setOpen(!open)}>
+        {open ? (
+          <X className="md:hidden"></X>
+        ) : (
+          <Menu className="md:hidden"></Menu>
+        )}
+        <ul className={`md:hidden absolute duration-1000  text-black ${open ? 'top-8':'-top-40'} `}>{links}</ul>
+
+        <h1>My Navbar</h1>
+      </span>
+      <ul className="md:flex hidden">{links}</ul>
+      <button>sing in</button>
     </nav>
   );
 };

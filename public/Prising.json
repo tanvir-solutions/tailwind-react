@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 9,
+    "duration": "month",
+    "description": "Perfect for beginners",
+    "features": [
+      "5 Projects",
+      "Basic Support",
+      "5GB Storage",
+      "Limited Access"
+    ],
+    "buttonText": "Get Started",
+    "popular": false
+  },
+  {
+    "id": 2,
+    "name": "Pro",
+    "price": 19,
+    
+    "duration": "month",
+    "description": "Best for professionals",
+    "features": [
+      "20 Projects",
+      "Priority Support",
+      "50GB Storage",
+      "Full Access"
+    ],
+    "buttonText": "Choose Pro",
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 49,
+    "duration": "month",
+    "description": "Perfect for growing businesses",
+    "features": [
+      "Unlimited Projects",
+      "24/7 Support",
+      "200GB Storage",
+      "Advanced Analytics"
+    ],
+    "buttonText": "Go Premium",
+    "popular": false
+  }
+]
